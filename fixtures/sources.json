@@ -1,0 +1,95 @@
+{
+  "retrieved_utc": "2026-12-20T08:35:27.629438+00:00",
+  "sources": [
+    {
+      "file": "2025-11-04.pem",
+      "source": "https://curl.se/ca/cacert-2025-11-04.pem",
+      "sha256": "8ac40bdd3d3e151a6b4078d2b2029796e8f843e3f86fbf2adbc4dd9f05e79def",
+      "split": "earlier"
+    },
+    {
+      "file": "2025-12-02.pem",
+      "source": "https://curl.se/ca/cacert-2025-12-02.pem",
+      "sha256": "f1407d974c5ed87d544bd931a278232e13925177e239fca370619aba63c757b4",
+      "split": "earlier"
+    },
+    {
+      "file": "2026-03-19.pem",
+      "source": "https://curl.se/ca/cacert-2026-03-19.pem",
+      "sha256": "b6e66569cc3d438dd5abe514d0df50005d570bfc96c14dca8f768d020cb96171",
+      "split": "earlier"
+    },
+    {
+      "file": "2026-05-14.pem",
+      "source": "https://curl.se/ca/cacert-2026-05-14.pem",
+      "sha256": "86a1f3366afac7c6f8ae9f3c779ac221129328c43f0ab2b8817eb2f362a5025c",
+      "split": "earlier"
+    },
+    {
+      "file": "2026-07-16.pem",
+      "source": "https://curl.se/ca/cacert-2026-07-16.pem",
+      "sha256": "3ff344e30b9b1ed2971044eabb438a08f2e2245ddb5f8ab1a3ad8b63ab4eaf91",
+      "split": "earlier"
+    },
+    {
+      "file": "2026-08-13.pem",
+      "source": "https://curl.se/ca/cacert-2026-08-13.pem",
+      "sha256": "f66dff1bdf8f96060b8177976f8b7d9254bc89bc4db933d769f7384d28480bc9",
+      "split": "earlier"
+    },
+    {
+      "file": "2026-09-25.pem",
+      "source": "https://curl.se/ca/cacert-2026-09-25.pem",
+      "sha256": "a41b5d356aea97a529fe27e0f7316d2f9d946d75927476cf9cf1b90637d00505",
+      "split": "earlier"
+    },
+    {
+      "file": "2026-10-20.pem",
+      "source": "https://curl.se/ca/cacert-2026-10-20.pem",
+      "sha256": "796f1389bfea13c0ed78f663b765baaff54a508e5483786bd6ece73c5e3e3cbe",
+      "split": "earlier"
+    },
+    {
+      "file": "2026-11-05.pem",
+      "source": "https://curl.se/ca/cacert-2026-11-05.pem",
+      "sha256": "427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285",
+      "split": "holdout"
+    },
+    {
+      "file": "2026-12-03.pem",
+      "source": "https://curl.se/ca/cacert-2026-12-03.pem",
+      "sha256": "e356a5219f234da64b8589947e3a6f1ed9fc0906358c8d354d804bf3c0ff2f12",
+      "split": "holdout"
+    },
+    {
+      "file": "definitions.json",
+      "source": "https://raw.githubusercontent.com/CycloneDX/specification/52dc6af1178c975df9b4e880ed34fee682daa7de/schema/cryptography-defs.schema.json",
+      "sha256": "0f551d632ed351ffdadfec6f3f4c0583d80f5d21fe9e7abeea310578f0fd3eb5",
+      "split": "format"
+    },
+    {
+      "file": "example.json",
+      "source": "https://raw.githubusercontent.com/CycloneDX/bom-examples/7d9172d00c88c05a8f1ccb90589d111870fc9d86/CBOM/Algorithm/bom.json",
+      "sha256": "2809c48f71f482679bf807337a236fc7c89bd0fae056f669bc91f431bf2c3a30",
+      "split": "format"
+    },
+    {
+      "file": "kafka.json",
+      "source": "https://raw.githubusercontent.com/cbomkit/cbomkit/f35e45d6449814d71632ec8d109d7a7b2c396841/example/kafka-cbom.json",
+      "sha256": "b486f046681dff081e1d50709a977759158f076b12dd03d5d72f748750294791",
+      "split": "format"
+    },
+    {
+      "file": "keycloak.json",
+      "source": "https://raw.githubusercontent.com/cbomkit/cbomkit/f35e45d6449814d71632ec8d109d7a7b2c396841/example/keycloak-cbom.json",
+      "sha256": "0e609973228c12132d2bfbccc946d3bed54c6f4ccf824bc27a3c22a05a05e3d4",
+      "split": "format"
+    },
+    {
+      "file": "schema.json",
+      "source": "https://raw.githubusercontent.com/CycloneDX/specification/52dc6af1178c975df9b4e880ed34fee682daa7de/schema/bom-1.7.schema.json",
+      "sha256": "73308edec3ab2d38bfffd993e96a042b594314143b6971a6e9ed98bbb6bd76ce",
+      "split": "format"
+    }
+  ]
+}

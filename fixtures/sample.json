@@ -1,0 +1,217 @@
+{
+  "schema_version": "1",
+  "revision": 1,
+  "as_of": 1796299200,
+  "window_days": 30,
+  "assets": [
+    {
+      "asset": "payouts",
+      "environment": "prod",
+      "digest": "92026d2711e8562e97e4159bebbecb5155f10b55b2e6e42648469d316dd2141a",
+      "owner": "payments",
+      "critical": true,
+      "supplier": false,
+      "retention_months": 84,
+      "lead_months": 4,
+      "required": [
+        "key_exchange",
+        "certificate_signature",
+        "certificate_key"
+      ],
+      "exceptions": {}
+    },
+    {
+      "asset": "support",
+      "environment": "prod",
+      "digest": "a18603086e5bdf9df88ccc9f5a083fed093e819976e87456b74dafcbd7011114",
+      "owner": "service-desk",
+      "critical": false,
+      "supplier": true,
+      "retention_months": 6,
+      "lead_months": 4,
+      "required": [
+        "key_exchange",
+        "certificate_signature",
+        "certificate_key"
+      ],
+      "exceptions": {}
+    },
+    {
+      "asset": "ledger",
+      "environment": "prod",
+      "digest": "fe14010b4fe83303852f0467c919ef9a7ca089b91e96e3aad7d426dd87079297",
+      "owner": null,
+      "critical": false,
+      "supplier": false,
+      "retention_months": 6,
+      "lead_months": 4,
+      "required": [
+        "key_exchange",
+        "certificate_signature",
+        "certificate_key"
+      ],
+      "exceptions": {}
+    },
+    {
+      "asset": "gateway",
+      "environment": "prod",
+      "digest": "4ea5ee68fea05586106890ded5733820bb77d919cda27bc4b8139b7cd33b8889",
+      "owner": "edge",
+      "critical": false,
+      "supplier": false,
+      "retention_months": 6,
+      "lead_months": 4,
+      "required": [
+        "key_exchange",
+        "certificate_signature",
+        "certificate_key"
+      ],
+      "exceptions": {}
+    }
+  ],
+  "facts": [
+    {
+      "asset": "payouts",
+      "environment": "prod",
+      "digest": "92026d2711e8562e97e4159bebbecb5155f10b55b2e6e42648469d316dd2141a",
+      "source": "tls",
+      "provider": "sample",
+      "evidence": "9f7252d5547b77bef114c26ddf644bbcf786b328913b12ddb058c739d0c4e60e",
+      "observed_at": 1796299140,
+      "role": "key_exchange",
+      "layer": "observed",
+      "algorithm": "X25519MLKEM768",
+      "certificate": null
+    },
+    {
+      "asset": "payouts",
+      "environment": "prod",
+      "digest": "92026d2711e8562e97e4159bebbecb5155f10b55b2e6e42648469d316dd2141a",
+      "source": "certificate",
+      "provider": "sample",
+      "evidence": "707c99a9a4e01a4ea8b40f18f8fbff177d5acf05c10046996133b7f002cd464b",
+      "observed_at": 1796212800,
+      "role": "certificate_key",
+      "layer": "configured",
+      "algorithm": "RSA-2048",
+      "certificate": "a9732ca0af63830e1e9433cd9422e96cf2cc6242432ec4b3d944a3b788db2dce"
+    },
+    {
+      "asset": "payouts",
+      "environment": "prod",
+      "digest": "92026d2711e8562e97e4159bebbecb5155f10b55b2e6e42648469d316dd2141a",
+      "source": "certificate",
+      "provider": "sample",
+      "evidence": "707c99a9a4e01a4ea8b40f18f8fbff177d5acf05c10046996133b7f002cd464b",
+      "observed_at": 1796212800,
+      "role": "certificate_signature",
+      "layer": "configured",
+      "algorithm": "ECDSA-SHA256",
+      "certificate": "a9732ca0af63830e1e9433cd9422e96cf2cc6242432ec4b3d944a3b788db2dce"
+    },
+    {
+      "asset": "support",
+      "environment": "prod",
+      "digest": "a18603086e5bdf9df88ccc9f5a083fed093e819976e87456b74dafcbd7011114",
+      "source": "tls",
+      "provider": "sample",
+      "evidence": "8771af99ca30c2b019bdefd677880723824a7f607f17ac843f93be8debcef0ec",
+      "observed_at": 1796299140,
+      "role": "key_exchange",
+      "layer": "observed",
+      "algorithm": "X25519",
+      "certificate": null
+    },
+    {
+      "asset": "support",
+      "environment": "prod",
+      "digest": "a18603086e5bdf9df88ccc9f5a083fed093e819976e87456b74dafcbd7011114",
+      "source": "certificate",
+      "provider": "sample",
+      "evidence": "a1976bfe816a22cd879502a420251db1b0738da9874c3234e912195686cf3d8b",
+      "observed_at": 1793275200,
+      "role": "certificate_key",
+      "layer": "configured",
+      "algorithm": "RSA-2048",
+      "certificate": "7c66c1f37e44c9f76c5ad0885f6955bdc7373decf3de4ff32e96f3f93e2e93bd"
+    },
+    {
+      "asset": "support",
+      "environment": "prod",
+      "digest": "a18603086e5bdf9df88ccc9f5a083fed093e819976e87456b74dafcbd7011114",
+      "source": "certificate",
+      "provider": "sample",
+      "evidence": "a1976bfe816a22cd879502a420251db1b0738da9874c3234e912195686cf3d8b",
+      "observed_at": 1793275200,
+      "role": "certificate_signature",
+      "layer": "configured",
+      "algorithm": "ECDSA-SHA256",
+      "certificate": "7c66c1f37e44c9f76c5ad0885f6955bdc7373decf3de4ff32e96f3f93e2e93bd"
+    },
+    {
+      "asset": "ledger",
+      "environment": "prod",
+      "digest": "fe14010b4fe83303852f0467c919ef9a7ca089b91e96e3aad7d426dd87079297",
+      "source": "tls",
+      "provider": "sample",
+      "evidence": "d8820905a374c0a116f4789c89fe274a937fb30451b2dcf04ec19b6426b3966e",
+      "observed_at": 1796299140,
+      "role": "key_exchange",
+      "layer": "supported",
+      "algorithm": "X25519MLKEM768",
+      "certificate": null
+    },
+    {
+      "asset": "gateway",
+      "environment": "prod",
+      "digest": "4ea5ee68fea05586106890ded5733820bb77d919cda27bc4b8139b7cd33b8889",
+      "source": "tls",
+      "provider": "sample",
+      "evidence": "e34cac71a8b349341c22ac3731a1e06c984c638b863eb6ee40a25ee0fd7595f8",
+      "observed_at": 1796299140,
+      "role": "key_exchange",
+      "layer": "observed",
+      "algorithm": "X25519MLKEM768",
+      "certificate": null
+    },
+    {
+      "asset": "gateway",
+      "environment": "prod",
+      "digest": "4ea5ee68fea05586106890ded5733820bb77d919cda27bc4b8139b7cd33b8889",
+      "source": "tls",
+      "provider": "sample",
+      "evidence": "3f251db73f53a7fba1944fa7823e4fe9a2b83a001723311507ada0cef0ce16bc",
+      "observed_at": 1796299150,
+      "role": "key_exchange",
+      "layer": "observed",
+      "algorithm": "X25519",
+      "certificate": null
+    },
+    {
+      "asset": "gateway",
+      "environment": "prod",
+      "digest": "4ea5ee68fea05586106890ded5733820bb77d919cda27bc4b8139b7cd33b8889",
+      "source": "certificate",
+      "provider": "sample",
+      "evidence": "ec266eddff4c778f552e231d2cb59a3a85f7fd934684668901d31ca7f74e8d20",
+      "observed_at": 1796212800,
+      "role": "certificate_key",
+      "layer": "configured",
+      "algorithm": "RSA-2048",
+      "certificate": "0f4f2c1b4d7ed5a526b5f67a9ccd924bb2933a6972d159c320b29787243f3fcb"
+    },
+    {
+      "asset": "gateway",
+      "environment": "prod",
+      "digest": "4ea5ee68fea05586106890ded5733820bb77d919cda27bc4b8139b7cd33b8889",
+      "source": "certificate",
+      "provider": "sample",
+      "evidence": "ec266eddff4c778f552e231d2cb59a3a85f7fd934684668901d31ca7f74e8d20",
+      "observed_at": 1796212800,
+      "role": "certificate_signature",
+      "layer": "configured",
+      "algorithm": "ECDSA-SHA256",
+      "certificate": "0f4f2c1b4d7ed5a526b5f67a9ccd924bb2933a6972d159c320b29787243f3fcb"
+    }
+  ]
+}

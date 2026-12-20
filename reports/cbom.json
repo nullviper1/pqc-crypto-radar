@@ -1,0 +1,631 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "bom-ref": "radar-0c860e69582f9bcd0b447554c43e8ae21b817c975aba5a4166252dc2c5feb821",
+      "cryptoProperties": {
+        "assetType": "algorithm"
+      },
+      "name": "RSA-2048",
+      "properties": [
+        {
+          "name": "radar:asset",
+          "value": "payouts"
+        },
+        {
+          "name": "radar:environment",
+          "value": "prod"
+        },
+        {
+          "name": "radar:role",
+          "value": "certificate_key"
+        },
+        {
+          "name": "radar:layer",
+          "value": "configured"
+        },
+        {
+          "name": "radar:artifact",
+          "value": "92026d2711e8562e97e4159bebbecb5155f10b55b2e6e42648469d316dd2141a"
+        },
+        {
+          "name": "radar:provider",
+          "value": "sample"
+        },
+        {
+          "name": "radar:source",
+          "value": "certificate"
+        },
+        {
+          "name": "radar:evidence",
+          "value": "707c99a9a4e01a4ea8b40f18f8fbff177d5acf05c10046996133b7f002cd464b"
+        },
+        {
+          "name": "radar:observedAt",
+          "value": "1796212800"
+        },
+        {
+          "name": "radar:scope",
+          "value": "current"
+        },
+        {
+          "name": "radar:decision",
+          "value": "plan"
+        },
+        {
+          "name": "radar:certificateSha256",
+          "value": "a9732ca0af63830e1e9433cd9422e96cf2cc6242432ec4b3d944a3b788db2dce"
+        }
+      ],
+      "type": "cryptographic-asset"
+    },
+    {
+      "bom-ref": "radar-4a84c74a44fc75194685e5178619727fa0efb26677c914b9b8ffbbcd823613d2",
+      "cryptoProperties": {
+        "assetType": "algorithm"
+      },
+      "name": "RSA-2048",
+      "properties": [
+        {
+          "name": "radar:asset",
+          "value": "gateway"
+        },
+        {
+          "name": "radar:environment",
+          "value": "prod"
+        },
+        {
+          "name": "radar:role",
+          "value": "certificate_key"
+        },
+        {
+          "name": "radar:layer",
+          "value": "configured"
+        },
+        {
+          "name": "radar:artifact",
+          "value": "4ea5ee68fea05586106890ded5733820bb77d919cda27bc4b8139b7cd33b8889"
+        },
+        {
+          "name": "radar:provider",
+          "value": "sample"
+        },
+        {
+          "name": "radar:source",
+          "value": "certificate"
+        },
+        {
+          "name": "radar:evidence",
+          "value": "ec266eddff4c778f552e231d2cb59a3a85f7fd934684668901d31ca7f74e8d20"
+        },
+        {
+          "name": "radar:observedAt",
+          "value": "1796212800"
+        },
+        {
+          "name": "radar:scope",
+          "value": "current"
+        },
+        {
+          "name": "radar:decision",
+          "value": "plan"
+        },
+        {
+          "name": "radar:certificateSha256",
+          "value": "0f4f2c1b4d7ed5a526b5f67a9ccd924bb2933a6972d159c320b29787243f3fcb"
+        }
+      ],
+      "type": "cryptographic-asset"
+    },
+    {
+      "bom-ref": "radar-6878c15525b490e68a727068351203f2bf5d27e8a31254a6e8126fd813584c8a",
+      "cryptoProperties": {
+        "assetType": "algorithm"
+      },
+      "name": "X25519",
+      "properties": [
+        {
+          "name": "radar:asset",
+          "value": "gateway"
+        },
+        {
+          "name": "radar:environment",
+          "value": "prod"
+        },
+        {
+          "name": "radar:role",
+          "value": "key_exchange"
+        },
+        {
+          "name": "radar:layer",
+          "value": "observed"
+        },
+        {
+          "name": "radar:artifact",
+          "value": "4ea5ee68fea05586106890ded5733820bb77d919cda27bc4b8139b7cd33b8889"
+        },
+        {
+          "name": "radar:provider",
+          "value": "sample"
+        },
+        {
+          "name": "radar:source",
+          "value": "tls"
+        },
+        {
+          "name": "radar:evidence",
+          "value": "3f251db73f53a7fba1944fa7823e4fe9a2b83a001723311507ada0cef0ce16bc"
+        },
+        {
+          "name": "radar:observedAt",
+          "value": "1796299150"
+        },
+        {
+          "name": "radar:scope",
+          "value": "current"
+        },
+        {
+          "name": "radar:decision",
+          "value": "review"
+        }
+      ],
+      "type": "cryptographic-asset"
+    },
+    {
+      "bom-ref": "radar-6d2f93a1bac75b78f756d01c191ce964101fde5702e3a191eb1a186c2052a9f6",
+      "cryptoProperties": {
+        "assetType": "algorithm"
+      },
+      "name": "ECDSA-SHA256",
+      "properties": [
+        {
+          "name": "radar:asset",
+          "value": "payouts"
+        },
+        {
+          "name": "radar:environment",
+          "value": "prod"
+        },
+        {
+          "name": "radar:role",
+          "value": "certificate_signature"
+        },
+        {
+          "name": "radar:layer",
+          "value": "configured"
+        },
+        {
+          "name": "radar:artifact",
+          "value": "92026d2711e8562e97e4159bebbecb5155f10b55b2e6e42648469d316dd2141a"
+        },
+        {
+          "name": "radar:provider",
+          "value": "sample"
+        },
+        {
+          "name": "radar:source",
+          "value": "certificate"
+        },
+        {
+          "name": "radar:evidence",
+          "value": "707c99a9a4e01a4ea8b40f18f8fbff177d5acf05c10046996133b7f002cd464b"
+        },
+        {
+          "name": "radar:observedAt",
+          "value": "1796212800"
+        },
+        {
+          "name": "radar:scope",
+          "value": "current"
+        },
+        {
+          "name": "radar:decision",
+          "value": "plan"
+        },
+        {
+          "name": "radar:certificateSha256",
+          "value": "a9732ca0af63830e1e9433cd9422e96cf2cc6242432ec4b3d944a3b788db2dce"
+        }
+      ],
+      "type": "cryptographic-asset"
+    },
+    {
+      "bom-ref": "radar-7c9297c8ced61d4f86419d72e26c21dd3550288b5cd1ce9e4fffb2f354f334b7",
+      "cryptoProperties": {
+        "assetType": "algorithm"
+      },
+      "name": "X25519MLKEM768",
+      "properties": [
+        {
+          "name": "radar:asset",
+          "value": "gateway"
+        },
+        {
+          "name": "radar:environment",
+          "value": "prod"
+        },
+        {
+          "name": "radar:role",
+          "value": "key_exchange"
+        },
+        {
+          "name": "radar:layer",
+          "value": "observed"
+        },
+        {
+          "name": "radar:artifact",
+          "value": "4ea5ee68fea05586106890ded5733820bb77d919cda27bc4b8139b7cd33b8889"
+        },
+        {
+          "name": "radar:provider",
+          "value": "sample"
+        },
+        {
+          "name": "radar:source",
+          "value": "tls"
+        },
+        {
+          "name": "radar:evidence",
+          "value": "e34cac71a8b349341c22ac3731a1e06c984c638b863eb6ee40a25ee0fd7595f8"
+        },
+        {
+          "name": "radar:observedAt",
+          "value": "1796299140"
+        },
+        {
+          "name": "radar:scope",
+          "value": "current"
+        },
+        {
+          "name": "radar:decision",
+          "value": "review"
+        }
+      ],
+      "type": "cryptographic-asset"
+    },
+    {
+      "bom-ref": "radar-8d76be20f2467640329ebe8772815227f5af99e8f9de9f3c6ffe892a98146f04",
+      "cryptoProperties": {
+        "assetType": "algorithm"
+      },
+      "name": "X25519",
+      "properties": [
+        {
+          "name": "radar:asset",
+          "value": "support"
+        },
+        {
+          "name": "radar:environment",
+          "value": "prod"
+        },
+        {
+          "name": "radar:role",
+          "value": "key_exchange"
+        },
+        {
+          "name": "radar:layer",
+          "value": "observed"
+        },
+        {
+          "name": "radar:artifact",
+          "value": "a18603086e5bdf9df88ccc9f5a083fed093e819976e87456b74dafcbd7011114"
+        },
+        {
+          "name": "radar:provider",
+          "value": "sample"
+        },
+        {
+          "name": "radar:source",
+          "value": "tls"
+        },
+        {
+          "name": "radar:evidence",
+          "value": "8771af99ca30c2b019bdefd677880723824a7f607f17ac843f93be8debcef0ec"
+        },
+        {
+          "name": "radar:observedAt",
+          "value": "1796299140"
+        },
+        {
+          "name": "radar:scope",
+          "value": "current"
+        },
+        {
+          "name": "radar:decision",
+          "value": "plan"
+        }
+      ],
+      "type": "cryptographic-asset"
+    },
+    {
+      "bom-ref": "radar-c2d47f9e64f1c8732d6bd4fc3280154fd967eb1935dcea7bc13b6287d9f10c2e",
+      "cryptoProperties": {
+        "assetType": "algorithm"
+      },
+      "name": "RSA-2048",
+      "properties": [
+        {
+          "name": "radar:asset",
+          "value": "support"
+        },
+        {
+          "name": "radar:environment",
+          "value": "prod"
+        },
+        {
+          "name": "radar:role",
+          "value": "certificate_key"
+        },
+        {
+          "name": "radar:layer",
+          "value": "configured"
+        },
+        {
+          "name": "radar:artifact",
+          "value": "a18603086e5bdf9df88ccc9f5a083fed093e819976e87456b74dafcbd7011114"
+        },
+        {
+          "name": "radar:provider",
+          "value": "sample"
+        },
+        {
+          "name": "radar:source",
+          "value": "certificate"
+        },
+        {
+          "name": "radar:evidence",
+          "value": "a1976bfe816a22cd879502a420251db1b0738da9874c3234e912195686cf3d8b"
+        },
+        {
+          "name": "radar:observedAt",
+          "value": "1793275200"
+        },
+        {
+          "name": "radar:scope",
+          "value": "historical"
+        },
+        {
+          "name": "radar:decision",
+          "value": "hold"
+        },
+        {
+          "name": "radar:certificateSha256",
+          "value": "7c66c1f37e44c9f76c5ad0885f6955bdc7373decf3de4ff32e96f3f93e2e93bd"
+        }
+      ],
+      "type": "cryptographic-asset"
+    },
+    {
+      "bom-ref": "radar-d356388b9318314ea14b5bd61b665c56c727b263570224639731cd0c34944c5d",
+      "cryptoProperties": {
+        "assetType": "algorithm"
+      },
+      "name": "ECDSA-SHA256",
+      "properties": [
+        {
+          "name": "radar:asset",
+          "value": "support"
+        },
+        {
+          "name": "radar:environment",
+          "value": "prod"
+        },
+        {
+          "name": "radar:role",
+          "value": "certificate_signature"
+        },
+        {
+          "name": "radar:layer",
+          "value": "configured"
+        },
+        {
+          "name": "radar:artifact",
+          "value": "a18603086e5bdf9df88ccc9f5a083fed093e819976e87456b74dafcbd7011114"
+        },
+        {
+          "name": "radar:provider",
+          "value": "sample"
+        },
+        {
+          "name": "radar:source",
+          "value": "certificate"
+        },
+        {
+          "name": "radar:evidence",
+          "value": "a1976bfe816a22cd879502a420251db1b0738da9874c3234e912195686cf3d8b"
+        },
+        {
+          "name": "radar:observedAt",
+          "value": "1793275200"
+        },
+        {
+          "name": "radar:scope",
+          "value": "historical"
+        },
+        {
+          "name": "radar:decision",
+          "value": "hold"
+        },
+        {
+          "name": "radar:certificateSha256",
+          "value": "7c66c1f37e44c9f76c5ad0885f6955bdc7373decf3de4ff32e96f3f93e2e93bd"
+        }
+      ],
+      "type": "cryptographic-asset"
+    },
+    {
+      "bom-ref": "radar-edb9d35b047813f6b54cd4839eaf544a1c18e2da05c8a9c2ff4e42a91d63d64a",
+      "cryptoProperties": {
+        "assetType": "algorithm"
+      },
+      "name": "X25519MLKEM768",
+      "properties": [
+        {
+          "name": "radar:asset",
+          "value": "payouts"
+        },
+        {
+          "name": "radar:environment",
+          "value": "prod"
+        },
+        {
+          "name": "radar:role",
+          "value": "key_exchange"
+        },
+        {
+          "name": "radar:layer",
+          "value": "observed"
+        },
+        {
+          "name": "radar:artifact",
+          "value": "92026d2711e8562e97e4159bebbecb5155f10b55b2e6e42648469d316dd2141a"
+        },
+        {
+          "name": "radar:provider",
+          "value": "sample"
+        },
+        {
+          "name": "radar:source",
+          "value": "tls"
+        },
+        {
+          "name": "radar:evidence",
+          "value": "9f7252d5547b77bef114c26ddf644bbcf786b328913b12ddb058c739d0c4e60e"
+        },
+        {
+          "name": "radar:observedAt",
+          "value": "1796299140"
+        },
+        {
+          "name": "radar:scope",
+          "value": "current"
+        },
+        {
+          "name": "radar:decision",
+          "value": "recorded"
+        }
+      ],
+      "type": "cryptographic-asset"
+    },
+    {
+      "bom-ref": "radar-f6548ce477b1b949f03eb099d995ec53e5c058f8ed6beb172aa9027337b8eac2",
+      "cryptoProperties": {
+        "assetType": "algorithm"
+      },
+      "name": "X25519MLKEM768",
+      "properties": [
+        {
+          "name": "radar:asset",
+          "value": "ledger"
+        },
+        {
+          "name": "radar:environment",
+          "value": "prod"
+        },
+        {
+          "name": "radar:role",
+          "value": "key_exchange"
+        },
+        {
+          "name": "radar:layer",
+          "value": "supported"
+        },
+        {
+          "name": "radar:artifact",
+          "value": "fe14010b4fe83303852f0467c919ef9a7ca089b91e96e3aad7d426dd87079297"
+        },
+        {
+          "name": "radar:provider",
+          "value": "sample"
+        },
+        {
+          "name": "radar:source",
+          "value": "tls"
+        },
+        {
+          "name": "radar:evidence",
+          "value": "d8820905a374c0a116f4789c89fe274a937fb30451b2dcf04ec19b6426b3966e"
+        },
+        {
+          "name": "radar:observedAt",
+          "value": "1796299140"
+        },
+        {
+          "name": "radar:scope",
+          "value": "current"
+        },
+        {
+          "name": "radar:decision",
+          "value": "hold"
+        }
+      ],
+      "type": "cryptographic-asset"
+    },
+    {
+      "bom-ref": "radar-f97bfcfe06e8f60652dfdf0e00cc5916218e924a2a998b34c9214e0d382e14f7",
+      "cryptoProperties": {
+        "assetType": "algorithm"
+      },
+      "name": "ECDSA-SHA256",
+      "properties": [
+        {
+          "name": "radar:asset",
+          "value": "gateway"
+        },
+        {
+          "name": "radar:environment",
+          "value": "prod"
+        },
+        {
+          "name": "radar:role",
+          "value": "certificate_signature"
+        },
+        {
+          "name": "radar:layer",
+          "value": "configured"
+        },
+        {
+          "name": "radar:artifact",
+          "value": "4ea5ee68fea05586106890ded5733820bb77d919cda27bc4b8139b7cd33b8889"
+        },
+        {
+          "name": "radar:provider",
+          "value": "sample"
+        },
+        {
+          "name": "radar:source",
+          "value": "certificate"
+        },
+        {
+          "name": "radar:evidence",
+          "value": "ec266eddff4c778f552e231d2cb59a3a85f7fd934684668901d31ca7f74e8d20"
+        },
+        {
+          "name": "radar:observedAt",
+          "value": "1796212800"
+        },
+        {
+          "name": "radar:scope",
+          "value": "current"
+        },
+        {
+          "name": "radar:decision",
+          "value": "plan"
+        },
+        {
+          "name": "radar:certificateSha256",
+          "value": "0f4f2c1b4d7ed5a526b5f67a9ccd924bb2933a6972d159c320b29787243f3fcb"
+        }
+      ],
+      "type": "cryptographic-asset"
+    }
+  ],
+  "properties": [
+    {
+      "name": "radar:snapshot",
+      "value": "6f6984f53bae2729f70d7ef5d6d01b9295bbbde70336814a02b535e5edd22829"
+    }
+  ],
+  "specVersion": "1.7",
+  "version": 1
+}

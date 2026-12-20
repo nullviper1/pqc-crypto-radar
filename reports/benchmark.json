@@ -1,0 +1,229 @@
+{
+  "bundles": {
+    "n": 30,
+    "p50_ms": 10.1382,
+    "p95_ms": 16.2608
+  },
+  "cbom_imports": {
+    "example.json": {
+      "algorithm_rows": 5,
+      "components": 5,
+      "decision": "hold",
+      "emitted": 5,
+      "version": "1.7"
+    },
+    "kafka.json": {
+      "algorithm_rows": 7,
+      "components": 11,
+      "decision": "hold",
+      "emitted": 7,
+      "version": "1.6"
+    },
+    "keycloak.json": {
+      "algorithm_rows": 22,
+      "components": 56,
+      "decision": "hold",
+      "emitted": 22,
+      "version": "1.6"
+    }
+  },
+  "certificate_observations": 1268,
+  "diff": {
+    "n": 9,
+    "p50_ms": 0.1431,
+    "p95_ms": 0.3585
+  },
+  "distinct_der": 153,
+  "holdout_der": 118,
+  "joins": {
+    "earlier": {
+      "name": {
+        "f1": 0.939178,
+        "fn": 27,
+        "fp": 84,
+        "fpr": 0.0007206,
+        "precision": 0.910733,
+        "recall": 0.969457,
+        "tn": 116486,
+        "tp": 857
+      },
+      "sha256": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "fpr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 116570,
+        "tp": 884
+      },
+      "subject": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "fpr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 116570,
+        "tp": 884
+      }
+    },
+    "holdout": {
+      "name": {
+        "f1": 0.9375,
+        "fn": 6,
+        "fp": 24,
+        "fpr": 0.000888,
+        "precision": 0.903614,
+        "recall": 0.974026,
+        "tn": 27003,
+        "tp": 225
+      },
+      "sha256": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "fpr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 27027,
+        "tp": 231
+      },
+      "subject": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "fpr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 27027,
+        "tp": 231
+      }
+    }
+  },
+  "peak_python_bytes": 606452,
+  "platform": "Windows",
+  "policy_regressions": 20,
+  "python": "3.12.16",
+  "shared_der": 118,
+  "snapshots": [
+    {
+      "file": "2025-11-04.pem",
+      "missing_common_name": 5,
+      "rows": 148,
+      "split": "earlier",
+      "unique": 148
+    },
+    {
+      "added": 0,
+      "continuing": 144,
+      "file": "2025-12-02.pem",
+      "missing_common_name": 5,
+      "removed": 4,
+      "rows": 144,
+      "same_subject_distinct_certificates": 0,
+      "split": "earlier",
+      "unique": 144
+    },
+    {
+      "added": 1,
+      "continuing": 144,
+      "file": "2026-03-19.pem",
+      "missing_common_name": 5,
+      "removed": 0,
+      "rows": 145,
+      "same_subject_distinct_certificates": 0,
+      "split": "earlier",
+      "unique": 145
+    },
+    {
+      "added": 0,
+      "continuing": 121,
+      "file": "2026-05-14.pem",
+      "missing_common_name": 4,
+      "removed": 24,
+      "rows": 121,
+      "same_subject_distinct_certificates": 0,
+      "split": "earlier",
+      "unique": 121
+    },
+    {
+      "added": 0,
+      "continuing": 119,
+      "file": "2026-07-16.pem",
+      "missing_common_name": 4,
+      "removed": 2,
+      "rows": 119,
+      "same_subject_distinct_certificates": 0,
+      "split": "earlier",
+      "unique": 119
+    },
+    {
+      "added": 4,
+      "continuing": 117,
+      "file": "2026-08-13.pem",
+      "missing_common_name": 3,
+      "removed": 2,
+      "rows": 121,
+      "same_subject_distinct_certificates": 0,
+      "split": "earlier",
+      "unique": 121
+    },
+    {
+      "added": 0,
+      "continuing": 121,
+      "file": "2026-09-25.pem",
+      "missing_common_name": 3,
+      "removed": 0,
+      "rows": 121,
+      "same_subject_distinct_certificates": 0,
+      "split": "earlier",
+      "unique": 121
+    },
+    {
+      "added": 0,
+      "continuing": 118,
+      "file": "2026-10-20.pem",
+      "missing_common_name": 3,
+      "removed": 3,
+      "rows": 118,
+      "same_subject_distinct_certificates": 0,
+      "split": "earlier",
+      "unique": 118
+    },
+    {
+      "added": 0,
+      "continuing": 118,
+      "file": "2026-11-05.pem",
+      "missing_common_name": 3,
+      "removed": 0,
+      "rows": 118,
+      "same_subject_distinct_certificates": 0,
+      "split": "holdout",
+      "unique": 118
+    },
+    {
+      "added": 0,
+      "continuing": 113,
+      "file": "2026-12-03.pem",
+      "missing_common_name": 3,
+      "removed": 5,
+      "rows": 113,
+      "same_subject_distinct_certificates": 0,
+      "split": "holdout",
+      "unique": 113
+    }
+  ],
+  "warning_dates": [
+    "2025-11-04.pem",
+    "2025-12-02.pem",
+    "2026-03-19.pem",
+    "2026-05-14.pem",
+    "2026-07-16.pem",
+    "2026-08-13.pem",
+    "2026-09-25.pem",
+    "2026-10-20.pem",
+    "2026-11-05.pem",
+    "2026-12-03.pem"
+  ]
+}

@@ -1,0 +1,90 @@
+name: PQC Crypto Radar
+description: Build a local CycloneDX inventory and require closed migration actions on Ubuntu
+outputs:
+  decision:
+    description: Either closed or blocked
+    value: ${{ steps.check.outputs.decision }}
+  sarif:
+    description: Absolute runner-local SARIF path when the checker produced a report
+    value: ${{ steps.check.outputs.sarif }}
+runs:
+  using: composite
+  steps:
+    - name: Evaluate the approved inventory snapshot
+      id: check
+      shell: /bin/bash --noprofile --norc -e -o pipefail {0}
+      env:
+        BASH_ENV: /dev/null
+      run: |
+        set -eu
+        umask 077
+        export PATH=/usr/bin:/bin
+        unset CDPATH PYTHONPATH PYTHONHOME
+        outcome=blocked
+        report=''
+        finish() {
+          printf 'decision=%s\n' "$outcome" >> "$GITHUB_OUTPUT"
+          if [[ -f "$report" ]]; then
+            printf 'sarif=%s\n' "$report" >> "$GITHUB_OUTPUT"
+          fi
+          if [[ "$outcome" == closed ]]; then
+            printf '### PQC Crypto Radar\n\nNo unresolved action was reported for the supplied scope.\n' >> "$GITHUB_STEP_SUMMARY"
+          else
+            printf '### PQC Crypto Radar\n\nReview the current evidence or the job setup. This gate did not pass.\n' >> "$GITHUB_STEP_SUMMARY"
+          fi
+        }
+        trap finish EXIT
+        [[ "$RUNNER_OS" == Linux && "$RUNNER_TEMP" == /* ]]
+        [[ "$RUNNER_TEMP" != *$'\n'* && "$RUNNER_TEMP" != *$'\r'* ]]
+        scratch="$(mktemp -d -- "$RUNNER_TEMP/crypto-radar.XXXXXXXX")"
+        cd -- "$scratch"
+        report="$scratch/exports/example.sarif"
+        workspace="$(realpath -e -- "$GITHUB_WORKSPACE")"
+        runtime="$(realpath -e -- "${pythonLocation:-/usr}")"
+        [[ "$runtime/" != "$workspace/"* && "$scratch/" != "$workspace/"* ]]
+        clean=(/usr/bin/env -i PATH=/usr/bin:/bin HOME="$scratch" TMPDIR="$scratch"
+               LD_LIBRARY_PATH="$runtime/lib" PIP_CONFIG_FILE=/dev/null)
+        "${clean[@]}" "$runtime/bin/python3.12" -I -m venv "$scratch/venv"
+        python="$scratch/venv/bin/python"
+        "${clean[@]}" "$python" -I -m pip --isolated --disable-pip-version-check install \
+          --no-cache-dir --only-binary=:all: --require-hashes -r "$GITHUB_ACTION_PATH/requirements.txt"
+
+        # Import only the pinned action package. The candidate checkout is data.
+        lib="$scratch/venv/lib/python3.12/site-packages/radar"
+        mkdir -- "$lib"
+        cp -- "$GITHUB_ACTION_PATH"/radar/*.py "$lib/"
+        cat > "$scratch/crypto-radar" <<'PY'
+        import os
+        import sys
+        import hashlib
+        from pathlib import Path
+        from radar.cli import main
+
+        workspace = Path(os.environ["WORKSPACE"])
+
+        def local(arg):
+            path = Path(arg)
+            if path.is_absolute() or ".." in path.parts or not path.parts:
+                raise SystemExit("Expected a relative workspace path")
+            target = workspace / path
+            if target.resolve() != target or not target.is_relative_to(workspace):
+                raise SystemExit("Indirect input paths are not supported")
+            return target
+
+        source=local(sys.argv[2])
+        if not source.is_file():
+            raise SystemExit("Regular inventory file required")
+        with source.open("rb") as handle:
+            payload=handle.read(8_388_609)
+        if len(payload)>8_388_608 or hashlib.sha256(payload).hexdigest()!=os.environ["PIN"]:
+            raise SystemExit("Supply the approved snapshot digest")
+        target=Path.cwd()/"input.json"
+        with target.open("xb") as fp:
+            fp.write(payload)
+        sys.argv[2] = str(target)
+        main()
+        PY
+        "${clean[@]}" WORKSPACE="$workspace" PIN="${RADAR_SHA256:?}" "$python" -I -B "$scratch/crypto-radar" build \
+          "${RADAR_INPUT:-inventory.json}" "$scratch/exports" --live --fail-on-open
+        [[ -s "$report" ]]
+        outcome=closed

@@ -1,0 +1,72 @@
+name: verify
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  quality:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - run: python -m pip install --require-hashes -r requirements-dev.txt
+      - run: python -m pip install --no-deps --no-build-isolation .
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: mypy --strict
+      - run: bandit -q -r radar scripts
+      - run: python -m pytest --cov=radar --cov-fail-under=80 -q
+      - run: python -m scripts.verify
+      - if: runner.os == 'Linux'
+        run: |
+          python -m scripts.sources ../schema-data --schemas-only
+          python -m scripts.verify --schema ../schema-data
+          python -m scripts.control
+          echo "RADAR_SHA256=$(sha256sum inventory.json | cut -d' ' -f1)" >> "$GITHUB_ENV"
+      - if: runner.os == 'Linux'
+        uses: ./
+        id: passing
+      - if: runner.os == 'Linux'
+        run: |
+          test "${{ steps.passing.outputs.decision }}" = closed
+          cp fixtures/sample.json inventory.json
+          echo "RADAR_SHA256=$(sha256sum inventory.json | cut -d' ' -f1)" >> "$GITHUB_ENV"
+      - if: runner.os == 'Linux'
+        id: held
+        uses: ./
+        continue-on-error: true
+      - if: runner.os == 'Linux'
+        run: |
+          test "${{ steps.held.outcome }}" = failure
+          test "${{ steps.held.outputs.decision }}" = blocked
+          grep -q 'R4' "${{ steps.held.outputs.sarif }}"
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      COMPOSE_PROJECT_NAME: radar-check-ci
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --require-hashes -r requirements-dev.txt
+      - run: docker compose build
+      - run: docker compose run --rm -T --no-deps api crypto-radar init /state/app.db
+      - run: docker compose up -d --no-build --wait --wait-timeout 120
+      - run: python -m scripts.smoke
+      - run: docker run --rm --read-only --network none --cap-drop ALL --tmpfs /tmp:size=32m pqc-crypto-radar:1.0.0 crypto-radar demo
+      - if: always()
+        run: docker compose down -v

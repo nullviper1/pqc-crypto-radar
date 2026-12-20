@@ -1,0 +1,15 @@
+{
+  "archive": "2025-11-04.pem",
+  "facts": 296,
+  "review_roles_per_report": 2,
+  "signed_import": {
+    "n": 20,
+    "p50_ms": 217.1711,
+    "p95_ms": 298.1706
+  },
+  "verified_report": {
+    "n": 20,
+    "p50_ms": 109.067,
+    "p95_ms": 151.6131
+  }
+}

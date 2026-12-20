@@ -1,0 +1,137 @@
+[
+  {
+    "label": "observed hybrid",
+    "group": "X25519MLKEM768",
+    "expected": "recorded",
+    "hybrid": true
+  },
+  {
+    "label": "offered only",
+    "group": "X25519MLKEM768",
+    "expected": "hold",
+    "hybrid": false,
+    "layer": "supported"
+  },
+  {
+    "label": "classical group",
+    "group": "X25519",
+    "expected": "plan",
+    "hybrid": false
+  },
+  {
+    "label": "unidentified",
+    "group": "unreported",
+    "expected": "hold",
+    "hybrid": false
+  },
+  {
+    "label": "old session",
+    "group": "X25519MLKEM768",
+    "expected": "hold",
+    "hybrid": false,
+    "age": 2592001
+  },
+  {
+    "label": "at 30 days",
+    "group": "X25519MLKEM768",
+    "expected": "recorded",
+    "hybrid": true,
+    "age": 2592000
+  },
+  {
+    "label": "replaced digest",
+    "group": "X25519MLKEM768",
+    "expected": "hold",
+    "hybrid": false,
+    "other": true
+  },
+  {
+    "label": "no owner",
+    "group": "X25519MLKEM768",
+    "expected": "hold",
+    "hybrid": true,
+    "owner": null
+  },
+  {
+    "label": "no facts",
+    "group": null,
+    "expected": "hold",
+    "hybrid": false
+  },
+  {
+    "label": "mixed traffic",
+    "group": "X25519MLKEM768",
+    "expected": "review",
+    "hybrid": true,
+    "extra": "X25519"
+  },
+  {
+    "label": "repeat observation",
+    "group": "X25519MLKEM768",
+    "expected": "recorded",
+    "hybrid": true,
+    "extra": "X25519MLKEM768"
+  },
+  {
+    "label": "active waiver",
+    "group": "X25519",
+    "expected": "exception",
+    "hybrid": false,
+    "waiver": 86400
+  },
+  {
+    "label": "expired waiver",
+    "group": "X25519",
+    "expected": "review",
+    "hybrid": false,
+    "waiver": 0
+  },
+  {
+    "label": "owner mismatch",
+    "group": "X25519",
+    "expected": "review",
+    "hybrid": false,
+    "waiver": 5,
+    "owner": "edge"
+  },
+  {
+    "label": "supports P384",
+    "group": "secp384r1",
+    "expected": "hold",
+    "hybrid": false,
+    "layer": "supported"
+  },
+  {
+    "label": "hybrid alternate",
+    "group": "SecP256r1MLKEM768",
+    "expected": "recorded",
+    "hybrid": true
+  },
+  {
+    "label": "wrong role",
+    "group": "ML-DSA-65",
+    "expected": "hold",
+    "hybrid": false
+  },
+  {
+    "label": "configured only",
+    "group": "X25519MLKEM768",
+    "expected": "hold",
+    "hybrid": false,
+    "layer": "configured"
+  },
+  {
+    "label": "configured disagreement",
+    "group": "X25519MLKEM768",
+    "expected": "review",
+    "hybrid": true,
+    "configuration": "X25519"
+  },
+  {
+    "label": "unreported plus waiver",
+    "group": null,
+    "expected": "hold",
+    "hybrid": false,
+    "waiver": 86400
+  }
+]

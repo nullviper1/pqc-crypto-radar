@@ -1,0 +1,279 @@
+[
+  {
+    "asset": "support",
+    "decision": "hold",
+    "digest": "a18603086e5bdf9df88ccc9f5a083fed093e819976e87456b74dafcbd7011114",
+    "environment": "prod",
+    "exception": null,
+    "families": [],
+    "hybrid_observed": false,
+    "latest": null,
+    "next": "Collect fresh evidence for this role and build",
+    "owner": "service-desk",
+    "reasons": [
+      "extended_planning",
+      "missing",
+      "stale"
+    ],
+    "reference": "7b25447909ee45edf59b557107c165aedd38465030672d24a5168f9ef10972e9",
+    "required": true,
+    "risk": 94,
+    "role": "certificate_key",
+    "rules": [
+      "R2",
+      "R4",
+      "R5"
+    ]
+  },
+  {
+    "asset": "support",
+    "decision": "hold",
+    "digest": "a18603086e5bdf9df88ccc9f5a083fed093e819976e87456b74dafcbd7011114",
+    "environment": "prod",
+    "exception": null,
+    "families": [],
+    "hybrid_observed": false,
+    "latest": null,
+    "next": "Collect fresh evidence for this role and build",
+    "owner": "service-desk",
+    "reasons": [
+      "extended_planning",
+      "missing",
+      "stale"
+    ],
+    "reference": "6d092a653edae5084ccc08f89d183c7dd0832664a602083f4b60ab1c4a040956",
+    "required": true,
+    "risk": 94,
+    "role": "certificate_signature",
+    "rules": [
+      "R2",
+      "R4",
+      "R5"
+    ]
+  },
+  {
+    "asset": "gateway",
+    "decision": "review",
+    "digest": "4ea5ee68fea05586106890ded5733820bb77d919cda27bc4b8139b7cd33b8889",
+    "environment": "prod",
+    "exception": null,
+    "families": [
+      "hybrid",
+      "migration"
+    ],
+    "hybrid_observed": true,
+    "latest": 1796299150,
+    "next": "Resolve discrepancy and refresh the evidence",
+    "owner": "edge",
+    "reasons": [
+      "mixed_sessions",
+      "transition_plan"
+    ],
+    "reference": "4e5360160fe174b4ca162bbf81a99844725ba7f6bd0a72628d3e8217b9593768",
+    "required": true,
+    "risk": 64,
+    "role": "key_exchange",
+    "rules": [
+      "R1",
+      "R2"
+    ]
+  },
+  {
+    "asset": "ledger",
+    "decision": "hold",
+    "digest": "fe14010b4fe83303852f0467c919ef9a7ca089b91e96e3aad7d426dd87079297",
+    "environment": "prod",
+    "exception": null,
+    "families": [],
+    "hybrid_observed": false,
+    "latest": null,
+    "next": "Assign an accountable service owner",
+    "owner": "unassigned",
+    "reasons": [
+      "missing",
+      "owner_missing"
+    ],
+    "reference": "79f780f996f8a261092283aff93d260095d37e2808c0107c6cf5066fb03cf86c",
+    "required": true,
+    "risk": 64,
+    "role": "certificate_key",
+    "rules": [
+      "R3",
+      "R4"
+    ]
+  },
+  {
+    "asset": "ledger",
+    "decision": "hold",
+    "digest": "fe14010b4fe83303852f0467c919ef9a7ca089b91e96e3aad7d426dd87079297",
+    "environment": "prod",
+    "exception": null,
+    "families": [],
+    "hybrid_observed": false,
+    "latest": null,
+    "next": "Assign an accountable service owner",
+    "owner": "unassigned",
+    "reasons": [
+      "missing",
+      "owner_missing"
+    ],
+    "reference": "8159856660f2dc3d32f18afa9aa7bbd51567fd41d4f942bf9687b16d62d23b94",
+    "required": true,
+    "risk": 64,
+    "role": "certificate_signature",
+    "rules": [
+      "R3",
+      "R4"
+    ]
+  },
+  {
+    "asset": "ledger",
+    "decision": "hold",
+    "digest": "fe14010b4fe83303852f0467c919ef9a7ca089b91e96e3aad7d426dd87079297",
+    "environment": "prod",
+    "exception": null,
+    "families": [],
+    "hybrid_observed": false,
+    "latest": null,
+    "next": "Assign an accountable service owner",
+    "owner": "unassigned",
+    "reasons": [
+      "no_negotiated_evidence",
+      "owner_missing"
+    ],
+    "reference": "f0d3db37e0bc45a74d2cbdf261785ce3ddc542fc0b3bd85d99aa6652edb06043",
+    "required": true,
+    "risk": 64,
+    "role": "key_exchange",
+    "rules": [
+      "R3",
+      "R4"
+    ]
+  },
+  {
+    "asset": "payouts",
+    "decision": "plan",
+    "digest": "92026d2711e8562e97e4159bebbecb5155f10b55b2e6e42648469d316dd2141a",
+    "environment": "prod",
+    "exception": null,
+    "families": [
+      "migration"
+    ],
+    "hybrid_observed": false,
+    "latest": 1796212800,
+    "next": "Schedule transition with the service team",
+    "owner": "payments",
+    "reasons": [
+      "extended_planning",
+      "transition_plan"
+    ],
+    "reference": "44099e870859ff9c2964a2cab909594370a593184ee2c4ca9638b9f8bb2db8d0",
+    "required": true,
+    "risk": 59,
+    "role": "certificate_key",
+    "rules": [
+      "R1",
+      "R5"
+    ]
+  },
+  {
+    "asset": "payouts",
+    "decision": "plan",
+    "digest": "92026d2711e8562e97e4159bebbecb5155f10b55b2e6e42648469d316dd2141a",
+    "environment": "prod",
+    "exception": null,
+    "families": [
+      "migration"
+    ],
+    "hybrid_observed": false,
+    "latest": 1796212800,
+    "next": "Schedule transition with the service team",
+    "owner": "payments",
+    "reasons": [
+      "extended_planning",
+      "transition_plan"
+    ],
+    "reference": "bebef1c682515ba4abf8b945d830acc74f4572f7e0cf7cc4f81bec434a644f86",
+    "required": true,
+    "risk": 59,
+    "role": "certificate_signature",
+    "rules": [
+      "R1",
+      "R5"
+    ]
+  },
+  {
+    "asset": "support",
+    "decision": "plan",
+    "digest": "a18603086e5bdf9df88ccc9f5a083fed093e819976e87456b74dafcbd7011114",
+    "environment": "prod",
+    "exception": null,
+    "families": [
+      "migration"
+    ],
+    "hybrid_observed": false,
+    "latest": 1796299140,
+    "next": "Schedule transition with the service team",
+    "owner": "service-desk",
+    "reasons": [
+      "extended_planning",
+      "transition_plan"
+    ],
+    "reference": "50e996cf36b4d231aa998dd5f3911b687bcff62742e0fd7d3af91264f7fa9a70",
+    "required": true,
+    "risk": 54,
+    "role": "key_exchange",
+    "rules": [
+      "R1",
+      "R5"
+    ]
+  },
+  {
+    "asset": "gateway",
+    "decision": "plan",
+    "digest": "4ea5ee68fea05586106890ded5733820bb77d919cda27bc4b8139b7cd33b8889",
+    "environment": "prod",
+    "exception": null,
+    "families": [
+      "migration"
+    ],
+    "hybrid_observed": false,
+    "latest": 1796212800,
+    "next": "Schedule transition with the service team",
+    "owner": "edge",
+    "reasons": [
+      "transition_plan"
+    ],
+    "reference": "e5fb80bdbf09b20b960f8a02f3f42cb52110a441a540b6b28064d41dc41d31f2",
+    "required": true,
+    "risk": 34,
+    "role": "certificate_key",
+    "rules": [
+      "R1"
+    ]
+  },
+  {
+    "asset": "gateway",
+    "decision": "plan",
+    "digest": "4ea5ee68fea05586106890ded5733820bb77d919cda27bc4b8139b7cd33b8889",
+    "environment": "prod",
+    "exception": null,
+    "families": [
+      "migration"
+    ],
+    "hybrid_observed": false,
+    "latest": 1796212800,
+    "next": "Schedule transition with the service team",
+    "owner": "edge",
+    "reasons": [
+      "transition_plan"
+    ],
+    "reference": "e1f8fa34273a981dfa15f407525adbe4e5e9a27a8dcfbac9001f80a7e40e2967",
+    "required": true,
+    "risk": 34,
+    "role": "certificate_signature",
+    "rules": [
+      "R1"
+    ]
+  }
+]

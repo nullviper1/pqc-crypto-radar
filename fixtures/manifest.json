@@ -1,0 +1,64 @@
+{
+  "schema_version": "1",
+  "revision": 1,
+  "as_of": 1796299200,
+  "assets": [
+    {
+      "asset": "payouts",
+      "environment": "prod",
+      "digest": "92026d2711e8562e97e4159bebbecb5155f10b55b2e6e42648469d316dd2141a",
+      "owner": "payments",
+      "critical": true,
+      "supplier": false,
+      "retention_months": 84,
+      "lead_months": 4,
+      "required": [
+        "key_exchange",
+        "cipher",
+        "application",
+        "provider",
+        "certificate_key",
+        "certificate_signature"
+      ],
+      "exceptions": {}
+    }
+  ],
+  "exports": [
+    {
+      "asset": "payouts",
+      "environment": "prod",
+      "provider": "sample",
+      "digest": "92026d2711e8562e97e4159bebbecb5155f10b55b2e6e42648469d316dd2141a",
+      "observed_at": 1796299140,
+      "source": "tls",
+      "file": "tls.txt"
+    },
+    {
+      "asset": "payouts",
+      "environment": "prod",
+      "provider": "sample",
+      "digest": "92026d2711e8562e97e4159bebbecb5155f10b55b2e6e42648469d316dd2141a",
+      "observed_at": 1796299140,
+      "source": "code",
+      "file": "declared.json"
+    },
+    {
+      "asset": "payouts",
+      "environment": "prod",
+      "provider": "sample",
+      "digest": "92026d2711e8562e97e4159bebbecb5155f10b55b2e6e42648469d316dd2141a",
+      "observed_at": 1796299140,
+      "source": "image",
+      "file": "image.json"
+    },
+    {
+      "asset": "payouts",
+      "environment": "prod",
+      "provider": "sample",
+      "digest": "92026d2711e8562e97e4159bebbecb5155f10b55b2e6e42648469d316dd2141a",
+      "observed_at": 1796299140,
+      "source": "configuration",
+      "file": "config.txt"
+    }
+  ]
+}

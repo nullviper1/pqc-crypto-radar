@@ -1,0 +1,310 @@
+{
+  "runs": [
+    {
+      "results": [
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 1. Reconcile incompatible, mixed or expired evidence"
+          },
+          "properties": {
+            "decision": "hold",
+            "reference": "7b25447909ee45edf59b557107c165aedd38465030672d24a5168f9ef10972e9",
+            "risk": 94
+          },
+          "ruleId": "R2"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 1. Obtain recent role-specific evidence for the target deployment"
+          },
+          "properties": {
+            "decision": "hold",
+            "reference": "7b25447909ee45edf59b557107c165aedd38465030672d24a5168f9ef10972e9",
+            "risk": 94
+          },
+          "ruleId": "R4"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 1. Confirm handling of long retention, lead time or a supplier dependency"
+          },
+          "properties": {
+            "decision": "hold",
+            "reference": "7b25447909ee45edf59b557107c165aedd38465030672d24a5168f9ef10972e9",
+            "risk": 94
+          },
+          "ruleId": "R5"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 2. Reconcile incompatible, mixed or expired evidence"
+          },
+          "properties": {
+            "decision": "hold",
+            "reference": "6d092a653edae5084ccc08f89d183c7dd0832664a602083f4b60ab1c4a040956",
+            "risk": 94
+          },
+          "ruleId": "R2"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 2. Obtain recent role-specific evidence for the target deployment"
+          },
+          "properties": {
+            "decision": "hold",
+            "reference": "6d092a653edae5084ccc08f89d183c7dd0832664a602083f4b60ab1c4a040956",
+            "risk": 94
+          },
+          "ruleId": "R4"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 2. Confirm handling of long retention, lead time or a supplier dependency"
+          },
+          "properties": {
+            "decision": "hold",
+            "reference": "6d092a653edae5084ccc08f89d183c7dd0832664a602083f4b60ab1c4a040956",
+            "risk": 94
+          },
+          "ruleId": "R5"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 3. Plan transition for a recorded public-key dependency"
+          },
+          "properties": {
+            "decision": "review",
+            "reference": "4e5360160fe174b4ca162bbf81a99844725ba7f6bd0a72628d3e8217b9593768",
+            "risk": 64
+          },
+          "ruleId": "R1"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 3. Reconcile incompatible, mixed or expired evidence"
+          },
+          "properties": {
+            "decision": "review",
+            "reference": "4e5360160fe174b4ca162bbf81a99844725ba7f6bd0a72628d3e8217b9593768",
+            "risk": 64
+          },
+          "ruleId": "R2"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 4. Assign an accountable owner or renew a lapsed decision"
+          },
+          "properties": {
+            "decision": "hold",
+            "reference": "79f780f996f8a261092283aff93d260095d37e2808c0107c6cf5066fb03cf86c",
+            "risk": 64
+          },
+          "ruleId": "R3"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 4. Obtain recent role-specific evidence for the target deployment"
+          },
+          "properties": {
+            "decision": "hold",
+            "reference": "79f780f996f8a261092283aff93d260095d37e2808c0107c6cf5066fb03cf86c",
+            "risk": 64
+          },
+          "ruleId": "R4"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 5. Assign an accountable owner or renew a lapsed decision"
+          },
+          "properties": {
+            "decision": "hold",
+            "reference": "8159856660f2dc3d32f18afa9aa7bbd51567fd41d4f942bf9687b16d62d23b94",
+            "risk": 64
+          },
+          "ruleId": "R3"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 5. Obtain recent role-specific evidence for the target deployment"
+          },
+          "properties": {
+            "decision": "hold",
+            "reference": "8159856660f2dc3d32f18afa9aa7bbd51567fd41d4f942bf9687b16d62d23b94",
+            "risk": 64
+          },
+          "ruleId": "R4"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 6. Assign an accountable owner or renew a lapsed decision"
+          },
+          "properties": {
+            "decision": "hold",
+            "reference": "f0d3db37e0bc45a74d2cbdf261785ce3ddc542fc0b3bd85d99aa6652edb06043",
+            "risk": 64
+          },
+          "ruleId": "R3"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 6. Obtain recent role-specific evidence for the target deployment"
+          },
+          "properties": {
+            "decision": "hold",
+            "reference": "f0d3db37e0bc45a74d2cbdf261785ce3ddc542fc0b3bd85d99aa6652edb06043",
+            "risk": 64
+          },
+          "ruleId": "R4"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 7. Plan transition for a recorded public-key dependency"
+          },
+          "properties": {
+            "decision": "plan",
+            "reference": "44099e870859ff9c2964a2cab909594370a593184ee2c4ca9638b9f8bb2db8d0",
+            "risk": 59
+          },
+          "ruleId": "R1"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 7. Confirm handling of long retention, lead time or a supplier dependency"
+          },
+          "properties": {
+            "decision": "plan",
+            "reference": "44099e870859ff9c2964a2cab909594370a593184ee2c4ca9638b9f8bb2db8d0",
+            "risk": 59
+          },
+          "ruleId": "R5"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 8. Plan transition for a recorded public-key dependency"
+          },
+          "properties": {
+            "decision": "plan",
+            "reference": "bebef1c682515ba4abf8b945d830acc74f4572f7e0cf7cc4f81bec434a644f86",
+            "risk": 59
+          },
+          "ruleId": "R1"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 8. Confirm handling of long retention, lead time or a supplier dependency"
+          },
+          "properties": {
+            "decision": "plan",
+            "reference": "bebef1c682515ba4abf8b945d830acc74f4572f7e0cf7cc4f81bec434a644f86",
+            "risk": 59
+          },
+          "ruleId": "R5"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 9. Plan transition for a recorded public-key dependency"
+          },
+          "properties": {
+            "decision": "plan",
+            "reference": "50e996cf36b4d231aa998dd5f3911b687bcff62742e0fd7d3af91264f7fa9a70",
+            "risk": 54
+          },
+          "ruleId": "R1"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 9. Confirm handling of long retention, lead time or a supplier dependency"
+          },
+          "properties": {
+            "decision": "plan",
+            "reference": "50e996cf36b4d231aa998dd5f3911b687bcff62742e0fd7d3af91264f7fa9a70",
+            "risk": 54
+          },
+          "ruleId": "R5"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 10. Plan transition for a recorded public-key dependency"
+          },
+          "properties": {
+            "decision": "plan",
+            "reference": "e5fb80bdbf09b20b960f8a02f3f42cb52110a441a540b6b28064d41dc41d31f2",
+            "risk": 34
+          },
+          "ruleId": "R1"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 11. Plan transition for a recorded public-key dependency"
+          },
+          "properties": {
+            "decision": "plan",
+            "reference": "e1f8fa34273a981dfa15f407525adbe4e5e9a27a8dcfbac9001f80a7e40e2967",
+            "risk": 34
+          },
+          "ruleId": "R1"
+        }
+      ],
+      "tool": {
+        "driver": {
+          "name": "PQC Crypto Radar",
+          "rules": [
+            {
+              "id": "R1",
+              "shortDescription": {
+                "text": "Plan transition for a recorded public-key dependency"
+              }
+            },
+            {
+              "id": "R2",
+              "shortDescription": {
+                "text": "Reconcile incompatible, mixed or expired evidence"
+              }
+            },
+            {
+              "id": "R3",
+              "shortDescription": {
+                "text": "Assign an accountable owner or renew a lapsed decision"
+              }
+            },
+            {
+              "id": "R4",
+              "shortDescription": {
+                "text": "Obtain recent role-specific evidence for the target deployment"
+              }
+            },
+            {
+              "id": "R5",
+              "shortDescription": {
+                "text": "Confirm handling of long retention, lead time or a supplier dependency"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "version": "2.1.0"
+}
