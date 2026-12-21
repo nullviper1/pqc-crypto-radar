@@ -71,7 +71,7 @@ The last command intentionally exits 1 after writing the reports. Use `--live` f
 The composite Action requires a protected `RADAR_SHA256` for the approved input and defaults to `inventory.json`. It uses the runner clock and blocks on open actions. See the [complete workflow, operator API and recovery runbook](docs/operations.md).
 
 ~~~yaml
-- uses: nullviper1/pqc-crypto-radar@v1.0.0
+- uses: nullviper1/pqc-crypto-radar@v1.0.1
 ~~~
 
 ## Why reconcile separate evidence?

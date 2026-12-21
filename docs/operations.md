@@ -118,7 +118,7 @@ jobs:
         with:
           python-version: '3.12'
       - id: assess
-        uses: nullviper1/pqc-crypto-radar@v1.0.0
+        uses: nullviper1/pqc-crypto-radar@v1.0.1
         env:
           RADAR_INPUT: inventory.json
           RADAR_SHA256: ${{ vars.RADAR_SHA256 }}

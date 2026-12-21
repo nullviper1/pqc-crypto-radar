@@ -1,5 +1,8 @@
 name: PQC Crypto Radar
 description: Build a local CycloneDX inventory and require closed migration actions on Ubuntu
+branding:
+  icon: lock
+  color: green
 outputs:
   decision:
     description: Either closed or blocked
