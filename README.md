@@ -1,5 +1,7 @@
 # PQC Crypto Radar
 
+[![CI](https://github.com/nullviper1/pqc-crypto-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/nullviper1/pqc-crypto-radar/actions/workflows/ci.yml)
+
 A payments team sees hybrid key exchange on a recent connection. Can it close the migration task for that service? Its certificate may still use a different algorithm, its application may sign records independently, and its next deployment may run an entirely different build.
 
 PQC Crypto Radar turns approved local exports into **one decision per deployment and cryptographic role**. A service owner gets an action list with reasons, source references and review dates. An architect gets a CycloneDX 1.7 CBOM. A reviewer can sign off on the backlog and see when its evidence has changed.
