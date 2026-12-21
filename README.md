@@ -149,4 +149,8 @@ Full subjects tied fingerprints in this sample. A separate same-subject reissue 
 
 Start as a single-host pilot with an approved local dataset. No customer traffic, legal compliance, enterprise availability, migration completion or paid adoption has been established. Before rollout, verify source mappings and ownership with a second reviewer, test procedure recovery and measure manual review effort.
 
-[Deployment and removal](docs/operations.md) · [Policy and data contracts](docs/evidence.md) · [Public evidence and limits](docs/benchmark.md) · [MIT license](LICENSE)
+[Deployment and removal](docs/operations.md) · [Policy and data contracts](docs/evidence.md) · [Public evidence and limits](docs/benchmark.md) · [PolyForm Noncommercial license](LICENSE)
+
+## Commercial use
+
+The code is free for personal, research, educational and other noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE). Using it inside a company, a paid product or a paid service needs a commercial licence: message [@nullviperad](https://x.com/nullviperad) on X. Earlier releases stay under MIT.
